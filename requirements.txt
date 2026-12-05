@@ -1,0 +1,8 @@
+streamlit==1.68.0
+geopandas==1.2.0
+pandas==2.2.3
+pandas-datareader==0.11.1
+pandas-gbq==0.30.0
+pandas-stubs==2.2.3.250527
+sklearn-pandas==2.2.0
+numpy==2.4.6
